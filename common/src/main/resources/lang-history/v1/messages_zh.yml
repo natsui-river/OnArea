@@ -1,0 +1,41 @@
+# OnArea - 中文（简体）消息定义
+
+lang-version: 1
+
+plugin:
+  enabled: "OnArea 已启用。"
+  disabled: "OnArea 已禁用。"
+
+error:
+  player_only: "&c此命令只能由玩家执行。"
+  invalid_coords: "&c坐标必须为数字。"
+  pos_not_set: "&c请设置 pos0 和 pos1 两个点。"
+  different_world: "&cpos0 和 pos1 必须在同一个世界中。"
+  id_exists: "&c错误：区域 ID '{id}' 已存在。"
+  area_not_found: "&c错误：找不到区域 '{id}'。"
+
+command:
+  pos0_set_manual: "&a已手动设置点 0：{coords}"
+  pos1_set_manual: "&a已手动设置点 1：{coords}"
+  pos0_set_current: "&a已将点 0 设置为当前位置：{coords}"
+  pos1_set_current: "&a已将点 1 设置为当前位置：{coords}"
+  create_usage: "&c用法：/onarea create <ID> <显示名称>"
+  create_success: "&b区域 '{id}' 已注册。"
+  edit_usage: "&c用法：/onarea edit <ID> <新显示名称>"
+  edit_success: "&b区域 '{id}' 的显示名称已更新。"
+  delete_usage: "&c用法：/onarea delete <ID>"
+  delete_success: "&b区域 '{id}' 已删除。"
+  list_header: "&6=== 已注册区域列表 ==="
+  debug_enabled: "&a区域边框调试: &2ON"
+  debug_disabled: "&a区域边框调试: &cOFF"
+
+help:
+  header: "&6=== OnArea 命令 ==="
+  pos0: "&e/onarea pos0 &f- 设置起点"
+  pos1: "&e/onarea pos1 &f- 设置终点"
+  create: "&e/onarea create <ID> <显示名称> &f- 创建区域"
+  edit: "&e/onarea edit <ID> <显示名称> &f- 更改显示名称"
+  delete: "&e/onarea delete <ID> &f- 删除区域"
+  list: "&e/onarea list &f- 显示区域列表"
+  lang: "&e/onarea lang <代码> &f- 更改语言（例：zh, en）"
+  debug: "&e/onarea debug &f- 切换区域边框显示"

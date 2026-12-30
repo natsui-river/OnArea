@@ -1,0 +1,61 @@
+# OnArea - Deutsche Nachrichtendefinitionen
+
+lang-version: 2
+
+plugin:
+  enabled: "OnArea wurde aktiviert."
+  disabled: "OnArea wurde deaktiviert."
+
+error:
+  invalid_id: "&cIDs dürfen weder '.' noch Leerzeichen enthalten."
+  point_not_found: "&cPunkt '{id}' nicht gefunden."
+  no_point: "&cMit dem Bereich '{id}' ist kein Punkt verknüpft."
+  not_linked: "&c'{point}' ist nicht mit '{area}' verknüpft."
+  player_not_found: "&cSpieler nicht gefunden: {player}"
+  specify_player: "&cBitte gib einen Spieler an."
+  no_permission: "&cDazu fehlt dir die Berechtigung."
+  tp_failed: "&c{player} konnte nicht teleportiert werden."
+  player_only: "&cDieser Befehl kann nur von Spielern ausgeführt werden."
+  invalid_coords: "&cKoordinaten müssen Zahlen sein."
+  pos_not_set: "&cBitte lege sowohl pos0 als auch pos1 fest."
+  different_world: "&cpos0 und pos1 müssen in der gleichen Welt sein."
+  id_exists: "&cFehler: Gebiets-ID '{id}' existiert bereits."
+  area_not_found: "&cFehler: Gebiet '{id}' wurde nicht gefunden."
+
+command:
+  point_set: "&bPunkt '{id}' gespeichert."
+  point_deleted: "&bPunkt '{id}' gelöscht."
+  point_list_header: "&6=== Punktliste ==="
+  point_usage: "&cVerwendung: /onarea point <set|delete|list|tp> [Punkt-ID]"
+  linked: "&b'{point}' mit '{area}' verknüpft."
+  unlinked: "&bVerknüpfung von '{point}' mit '{area}' entfernt."
+  link_usage: "&cVerwendung: /onarea <link|unlink> <Bereich-ID> <Punkt-ID> [default]"
+  tp_usage: "&cVerwendung: /onarea tp <Bereich-ID> [Spieler]"
+  tp_success: "&b{player} wurde teleportiert."
+  pos0_set_manual: "&aPunkt 0 manuell gesetzt: {coords}"
+  pos1_set_manual: "&aPunkt 1 manuell gesetzt: {coords}"
+  pos0_set_current: "&aPunkt 0 auf aktuellen Standort gesetzt: {coords}"
+  pos1_set_current: "&aPunkt 1 auf aktuellen Standort gesetzt: {coords}"
+  create_usage: "&cVerwendung: /onarea create <ID> <Anzeigename>"
+  create_success: "&bGebiet '{id}' wurde registriert."
+  edit_usage: "&cVerwendung: /onarea edit <ID> <neuer Anzeigename>"
+  edit_success: "&bAnzeigename des Gebiets '{id}' wurde aktualisiert."
+  delete_usage: "&cVerwendung: /onarea delete <ID>"
+  delete_success: "&bGebiet '{id}' wurde gelöscht."
+  list_header: "&6=== Liste der registrierten Gebiete ==="
+  debug_enabled: "&aGebietsrahmen-Debug: &2AN"
+  debug_disabled: "&aGebietsrahmen-Debug: &cAUS"
+
+help:
+  point: "&e/onarea point set <Punkt-ID> [Name] &f- Aktuelle Position als Punkt speichern"
+  link: "&e/onarea link <Bereich-ID> <Punkt-ID> [default] &f- Punkt mit Bereich verknüpfen"
+  tp: "&e/onarea tp <Bereich-ID> [Spieler] &f- Zu einem Bereich teleportieren"
+  header: "&6=== OnArea-Befehle ==="
+  pos0: "&e/onarea pos0 &f- Startpunkt setzen"
+  pos1: "&e/onarea pos1 &f- Endpunkt setzen"
+  create: "&e/onarea create <ID> <Name> &f- Gebiet erstellen"
+  edit: "&e/onarea edit <ID> <Name> &f- Anzeigename ändern"
+  delete: "&e/onarea delete <ID> &f- Gebiet löschen"
+  list: "&e/onarea list &f- Gebietsliste anzeigen"
+  lang: "&e/onarea lang <Code> &f- Sprache ändern (z.B.: de, en)"
+  debug: "&e/onarea debug &f- Gebietsrahmen umschalten"

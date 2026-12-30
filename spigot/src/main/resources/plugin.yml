@@ -1,0 +1,20 @@
+name: OnArea
+author: 大廣の巣
+version: 1.6.1
+main: ohiro.nest.onarea.OnAreaPlugin
+api-version: 1.13
+folia-supported: true
+softdepend: [ProtocolLib, packetevents, PlaceholderAPI]
+commands:
+  onarea:
+    description: OnAreaエリア管理コマンド
+    usage: /onarea <pos0|pos1|create|edit|delete|actionbar|list|lang|debug|point|link|unlink|tp>
+permissions:
+  onarea.admin:
+    description: OnArea全コマンド実行権限
+    default: op
+    children:
+      onarea.tp: true
+  onarea.tp:
+    description: 自分自身をOnAreaエリアへテレポートする権限
+    default: op

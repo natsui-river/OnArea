@@ -1,0 +1,72 @@
+# OnArea Plugin Configuration
+
+# Language setting
+# Supported: ja, en, zh, es, pt, ru, de, fr, ko
+# Set to "auto" to detect from the server's JVM locale automatically.
+# Players can override this individually with: /onarea lang <code>
+language: auto
+
+# Action bar display settings
+action-bar:
+  # Whether to show area names in the action bar at all.
+  # Set to false if you use areas only for management (teleport, events, API,
+  # placeholders). To hide single areas instead: /onarea actionbar <ID> off
+  enabled: true
+
+  # Whether to keep resending the action bar message while the player stays in an area.
+  #
+  # true  (default) — Resend the message every second so it never fades while
+  #                   the player remains inside the area.
+  #
+  # false           — Send the message only once when the player enters the area
+  #                   (Behavior prior to version 1.1.0). The bar will fade out on
+  #                   its own after about 3 seconds even if the player stays inside.
+  keep-alive: true
+
+  # How the action bar behaves when a player leaves an area.
+  #
+  # false (default) — Stop sending the message and let the client fade it out
+  #                   naturally (approximately 3 seconds). 
+  #                   Recommended because sending an empty string can leave a black
+  #                   background on some clients.
+  #
+  # true            — Immediately send an empty string to force-clear the bar
+  #                   (Behavior prior to version 1.1.0).
+  #                   Use this if you prefer instant removal over a smooth fade.
+  force-clear-on-exit: false
+
+  # How the area name is shown when other plugins also use the action bar.
+  #
+  # The client has only ONE action bar slot, so two plugins sending to it overwrite
+  # each other and the text flickers. "merge" avoids this by appending the area name
+  # to the other plugin's message instead of competing with it:
+  #
+  #     <other plugin's message><separator><area name>
+  #
+  # Merging needs ProtocolLib or PacketEvents (2.x) installed on the server.
+  #
+  # auto       (default) — Use merge if ProtocolLib or PacketEvents is installed,
+  #                        otherwise behave as "standalone".
+  # merge                — Same as auto, but logs a warning if neither is installed.
+  # standalone           — Never merge. Resend the area name every second,
+  #                        regardless of what other plugins send.
+  mode: auto
+
+  # Settings used only when merging is active.
+  merge:
+    # Which packet library to use. Only one is ever used at a time.
+    # auto (ProtocolLib first, then PacketEvents) / protocollib / packetevents
+    provider: auto
+
+    # Where to put the area name relative to the other plugin's message.
+    # suffix = after it (default) / prefix = before it
+    # Note: the text is centered on screen, so the other plugin's message shifts
+    # slightly toward the opposite side when the area name is added.
+    position: suffix
+
+    # Text placed between the two messages (spaces by default).
+    separator: "  "
+
+# Internal version number used to detect outdated config files and migrate them
+# automatically on plugin startup. Do not edit this value manually.
+config-version: 3

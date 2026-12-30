@@ -1,0 +1,41 @@
+# OnArea - English message definitions
+
+lang-version: 1
+
+plugin:
+  enabled: "OnArea has been enabled."
+  disabled: "OnArea has been disabled."
+
+error:
+  player_only: "&cThis command can only be used by players."
+  invalid_coords: "&cCoordinates must be numbers."
+  pos_not_set: "&cPlease set both pos0 and pos1."
+  different_world: "&cpos0 and pos1 must be in the same world."
+  id_exists: "&cError: Area ID '{id}' already exists."
+  area_not_found: "&cError: Area '{id}' not found."
+
+command:
+  pos0_set_manual: "&aPoint 0 set manually: {coords}"
+  pos1_set_manual: "&aPoint 1 set manually: {coords}"
+  pos0_set_current: "&aPoint 0 set to current location: {coords}"
+  pos1_set_current: "&aPoint 1 set to current location: {coords}"
+  create_usage: "&cUsage: /onarea create <ID> <display name>"
+  create_success: "&bArea '{id}' has been created."
+  edit_usage: "&cUsage: /onarea edit <ID> <new display name>"
+  edit_success: "&bDisplay name of area '{id}' has been updated."
+  delete_usage: "&cUsage: /onarea delete <ID>"
+  delete_success: "&bArea '{id}' has been deleted."
+  list_header: "&6=== Registered Area List ==="
+  debug_enabled: "&aArea border debug: &2ON"
+  debug_disabled: "&aArea border debug: &cOFF"
+
+help:
+  header: "&6=== OnArea Commands ==="
+  pos0: "&e/onarea pos0 &f- Set starting point"
+  pos1: "&e/onarea pos1 &f- Set ending point"
+  create: "&e/onarea create <ID> <display name> &f- Create area"
+  edit: "&e/onarea edit <ID> <display name> &f- Change display name"
+  delete: "&e/onarea delete <ID> &f- Delete area"
+  list: "&e/onarea list &f- Show area list"
+  lang: "&e/onarea lang <code> &f- Change language (e.g. ja, en)"
+  debug: "&e/onarea debug &f- Toggle area border display"

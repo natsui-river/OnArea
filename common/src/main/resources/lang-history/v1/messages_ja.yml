@@ -1,0 +1,41 @@
+# OnArea - 日本語メッセージ定義
+
+lang-version: 1
+
+plugin:
+  enabled: "OnAreaが有効になりました。"
+  disabled: "OnAreaが無効になりました。"
+
+error:
+  player_only: "&cこのコマンドはプレイヤーのみ実行可能です。"
+  invalid_coords: "&c座標は数値で指定してください。"
+  pos_not_set: "&cpos0とpos1の両方を設定してください。"
+  different_world: "&cpos0とpos1は同じワールドに設定してください。"
+  id_exists: "&cエラー: エリアID '{id}' は既に存在します。"
+  area_not_found: "&cエラー: エリア '{id}' が見つかりません。"
+
+command:
+  pos0_set_manual: "&aポイント0を数値で設定しました: {coords}"
+  pos1_set_manual: "&aポイント1を数値で設定しました: {coords}"
+  pos0_set_current: "&aポイント0を現在地に設定しました: {coords}"
+  pos1_set_current: "&aポイント1を現在地に設定しました: {coords}"
+  create_usage: "&c使用法: /onarea create <ID> <表示名>"
+  create_success: "&bエリア '{id}' を登録しました。"
+  edit_usage: "&c使用法: /onarea edit <ID> <新しい表示名>"
+  edit_success: "&bエリア '{id}' の表示名を更新しました。"
+  delete_usage: "&c使用法: /onarea delete <ID>"
+  delete_success: "&bエリア '{id}' を削除しました。"
+  list_header: "&6=== 登録済みエリア一覧 ==="
+  debug_enabled: "&aエリア枠線デバッグ: &2ON"
+  debug_disabled: "&aエリア枠線デバッグ: &cOFF"
+
+help:
+  header: "&6=== OnArea コマンド ==="
+  pos0: "&e/onarea pos0 &f- 始点を設定"
+  pos1: "&e/onarea pos1 &f- 終点を設定"
+  create: "&e/onarea create <ID> <表示名> &f- エリア作成"
+  edit: "&e/onarea edit <ID> <表示名> &f- 表示名の変更"
+  delete: "&e/onarea delete <ID> &f- エリア削除"
+  list: "&e/onarea list &f- エリア一覧表示"
+  lang: "&e/onarea lang <言語コード> &f- 言語を変更 (例: ja, en)"
+  debug: "&e/onarea debug &f- エリア枠線表示の切り替え"
