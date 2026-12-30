@@ -1,3 +1,5 @@
+# OnArea
+
 A lightweight SpigotMC plugin that allows you to define specific areas and points within your server. When a player enters a designated area, its name can be automatically displayed on their action bar. The display can also be turned off, so areas can be used purely for server management.
 
 ## **Area Creation & Management**
