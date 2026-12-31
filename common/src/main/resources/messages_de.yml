@@ -1,6 +1,6 @@
 # OnArea - Deutsche Nachrichtendefinitionen
 
-lang-version: 4
+lang-version: 5
 
 plugin:
   enabled: "OnArea wurde aktiviert."
@@ -9,7 +9,7 @@ plugin:
 error:
   invalid_id: "&cIDs dürfen weder '.' noch Leerzeichen enthalten."
   point_not_found: "&cPunkt '{id}' nicht gefunden."
-  no_point: "&cMit dem Bereich '{id}' ist kein Punkt verknüpft."
+  no_point: "&cMit dem Gebiet '{id}' ist kein Punkt verknüpft."
   not_linked: "&c'{point}' ist nicht mit '{area}' verknüpft."
   player_not_found: "&cSpieler nicht gefunden: &f{player}"
   specify_player: "&cBitte gib einen Spieler an."
@@ -25,7 +25,7 @@ error:
 command:
   actionbar_on: "&aAktionsleiste für Gebiet '{id}' ist jetzt AN."
   actionbar_off: "&aAktionsleiste für Gebiet '{id}' ist jetzt AUS."
-  actionbar_usage: "&eVerwendung: /onarea actionbar <Bereich-ID> <on|off>"
+  actionbar_usage: "&eVerwendung: /onarea actionbar <Gebiets-ID> <on|off>"
   list_hidden: "(Aktionsleiste aus)"
   point_set: "&aPunkt '{id}' gespeichert."
   point_deleted: "&aPunkt '{id}' gelöscht."
@@ -33,8 +33,8 @@ command:
   point_usage: "&eVerwendung: /onarea point <set|delete|list|tp> [Punkt-ID]"
   linked: "&a'{point}' mit '{area}' verknüpft."
   unlinked: "&aVerknüpfung von '{point}' mit '{area}' entfernt."
-  link_usage: "&eVerwendung: /onarea <link|unlink> <Bereich-ID> <Punkt-ID> [default]"
-  tp_usage: "&eVerwendung: /onarea tp <Bereich-ID> [Spieler]"
+  link_usage: "&eVerwendung: /onarea <link|unlink> <Gebiets-ID> <Punkt-ID> [default]"
+  tp_usage: "&eVerwendung: /onarea tp <Gebiets-ID> [Spieler]"
   tp_success: "&a{player} wurde teleportiert."
   pos0_set_manual: "&aPunkt 0 manuell gesetzt: {coords}"
   pos1_set_manual: "&aPunkt 1 manuell gesetzt: {coords}"
@@ -51,10 +51,10 @@ command:
   debug_disabled: "&aGebietsrahmen-Debug: &cAUS"
 
 help:
-  actionbar: "&e/onarea actionbar <Bereich-ID> <on|off> &f- Anzeige in der Aktionsleiste umschalten"
+  actionbar: "&e/onarea actionbar <Gebiets-ID> <on|off> &f- Anzeige in der Aktionsleiste umschalten"
   point: "&e/onarea point set <Punkt-ID> [Name] &f- Aktuelle Position als Punkt speichern"
-  link: "&e/onarea link <Bereich-ID> <Punkt-ID> [default] &f- Punkt mit Bereich verknüpfen"
-  tp: "&e/onarea tp <Bereich-ID> [Spieler] &f- Zu einem Bereich teleportieren"
+  link: "&e/onarea link <Gebiets-ID> <Punkt-ID> [default] &f- Punkt mit Gebiet verknüpfen"
+  tp: "&e/onarea tp <Gebiets-ID> [Spieler] &f- Zu einem Gebiet teleportieren"
   header: "&6=== OnArea-Befehle ==="
   pos0: "&e/onarea pos0 &f- Startpunkt setzen"
   pos1: "&e/onarea pos1 &f- Endpunkt setzen"

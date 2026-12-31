@@ -1,6 +1,6 @@
 # OnArea - 한국어 메시지 정의
 
-lang-version: 4
+lang-version: 5
 
 plugin:
   enabled: "OnArea가 활성화되었습니다."

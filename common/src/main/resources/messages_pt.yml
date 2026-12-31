@@ -1,6 +1,6 @@
 # OnArea - Definição de mensagens em português
 
-lang-version: 4
+lang-version: 5
 
 plugin:
   enabled: "OnArea foi ativado."
@@ -19,8 +19,8 @@ error:
   invalid_coords: "&cAs coordenadas devem ser números."
   pos_not_set: "&cPor favor, defina tanto o pos0 quanto o pos1."
   different_world: "&cpos0 e pos1 devem estar no mesmo mundo."
-  id_exists: "&cErro: O ID de área '{id}' já existe."
-  area_not_found: "&cErro: Área '{id}' não encontrada."
+  id_exists: "&cO ID de área '{id}' já existe."
+  area_not_found: "&cÁrea '{id}' não encontrada."
 
 command:
   actionbar_on: "&aBarra de ação da área '{id}' ativada."

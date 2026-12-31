@@ -1,6 +1,6 @@
 # OnArea - 中文（简体）消息定义
 
-lang-version: 4
+lang-version: 5
 
 plugin:
   enabled: "OnArea 已启用。"
@@ -19,8 +19,8 @@ error:
   invalid_coords: "&c坐标必须为数字。"
   pos_not_set: "&c请设置 pos0 和 pos1 两个点。"
   different_world: "&cpos0 和 pos1 必须在同一个世界中。"
-  id_exists: "&c区域 ID '{id}' 已存在。"
-  area_not_found: "&c找不到区域 '{id}'。"
+  id_exists: "&c区域 ID“{id}”已存在。"
+  area_not_found: "&c找不到区域“{id}”。"
 
 command:
   actionbar_on: "&a已开启区域“{id}”的动作栏显示。"
@@ -41,11 +41,11 @@ command:
   pos0_set_current: "&a已将点 0 设置为当前位置：{coords}"
   pos1_set_current: "&a已将点 1 设置为当前位置：{coords}"
   create_usage: "&e用法：/onarea create <ID> <显示名称>"
-  create_success: "&a区域 '{id}' 已注册。"
+  create_success: "&a区域“{id}”已注册。"
   edit_usage: "&e用法：/onarea edit <ID> <新显示名称>"
-  edit_success: "&a区域 '{id}' 的显示名称已更新。"
+  edit_success: "&a区域“{id}”的显示名称已更新。"
   delete_usage: "&e用法：/onarea delete <ID>"
-  delete_success: "&a区域 '{id}' 已删除。"
+  delete_success: "&a区域“{id}”已删除。"
   list_header: "&6=== 已注册区域列表 ==="
   debug_enabled: "&a区域边框调试: &2ON"
   debug_disabled: "&a区域边框调试: &cOFF"

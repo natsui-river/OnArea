@@ -1,6 +1,6 @@
 name: OnArea
 author: 大廣の巣
-version: 1.6.1
+version: 1.6.2
 main: ohiro.nest.onarea.OnAreaPlugin
 api-version: 1.13
 folia-supported: true

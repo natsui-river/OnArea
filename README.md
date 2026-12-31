@@ -62,9 +62,10 @@ PlaceholderAPI is optional. When it is installed, area display names can contain
 
 ## **Multilingual Support**
 
-* Supports 9 languages: 日本語, English, 简体中文, 한국어, Español, Português, Русский, Deutsch, Français
+* Supports 37 languages: 日本語 (`ja`), English (`en`), 简体中文 (`zh`), 한국어 (`ko`), Español (`es`), Português (`pt`), Русский (`ru`), Deutsch (`de`), Français (`fr`), 繁體中文 (`zh_tw`), Svenska (`sv`), Dansk (`da`), Norsk (`no`), Suomi (`fi`), Íslenska (`is`), Nederlands (`nl`), Gaeilge (`ga`), Italiano (`it`), Ελληνικά (`el`), Malti (`mt`), Polski (`pl`), Čeština (`cs`), Slovenčina (`sk`), Magyar (`hu`), Română (`ro`), Български (`bg`), Українська (`uk`), Eesti (`et`), Latviešu (`lv`), Lietuvių (`lt`), Hrvatski (`hr`), Slovenščina (`sl`), Српски (`sr`), Türkçe (`tr`), Tiếng Việt (`vi`), ไทย (`th`), Bahasa Indonesia (`id`)
 * The system automatically detects the player's Minecraft client language and displays messages in the corresponding language.
 * For unsupported languages, the server's default language will be used. You can configure this in `config.yml` under the language setting (setting it to `auto` will automatically detect the language based on the server's OS).
+* To set Norwegian as the server language, keep the quotes: `language: "no"`. Without them, YAML reads `no` as `false`.
 * Language files are created only for the languages actually used. You can edit them, or add your own `messages_<code>.yml`.
 * When the plugin is updated, new messages are added to your language files while your customized messages are kept.
 * Users with `onarea.admin` can also manually set their language using the `/onarea lang` command. These individual settings will persist even after a server restart.
@@ -86,7 +87,7 @@ PlaceholderAPI is optional. When it is installed, area display names can contain
 * `/onarea unlink <AreaID> <PointID>` – Removes a link.
 * `/onarea tp <AreaID> [player]` – Teleports to the area's default point.
 * `/onarea lang` – Displays the current language setting, its source (manual/automatic), and the available languages.
-* `/onarea lang <code>` – Changes the language (ja, en, zh, ko, es, pt, ru, de, fr, or a custom one).
+* `/onarea lang <code>` – Changes the language (e.g. `ja`, `en`, `zh_tw`; see the list under Multilingual Support, or use a custom one).
 * `/onarea lang reset` – Clears the manual language setting and reverts to automatic detection.
 * `/onarea debug` – Displays registered areas with borders. Running it again will hide them.
 

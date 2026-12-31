@@ -1,6 +1,6 @@
 # OnArea - 日本語メッセージ定義
 
-lang-version: 4
+lang-version: 5
 
 plugin:
   enabled: "OnAreaが有効になりました。"

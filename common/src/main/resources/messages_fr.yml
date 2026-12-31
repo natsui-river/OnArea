@@ -1,6 +1,6 @@
 # OnArea - Définitions des messages en français
 
-lang-version: 4
+lang-version: 5
 
 plugin:
   enabled: "OnArea a été activé."
@@ -47,8 +47,8 @@ command:
   delete_usage: "&eUtilisation : /onarea delete <ID>"
   delete_success: "&aZone '{id}' supprimée."
   list_header: "&6=== Liste des zones enregistrées ==="
-  debug_enabled: "&aDébug bordure de zone : &2ON"
-  debug_disabled: "&aDébug bordure de zone : &cOFF"
+  debug_enabled: "&aDébogage des bordures de zone : &2ON"
+  debug_disabled: "&aDébogage des bordures de zone : &cOFF"
 
 help:
   actionbar: "&e/onarea actionbar <ID de zone> <on|off> &f- Activer ou désactiver la barre d'action"
