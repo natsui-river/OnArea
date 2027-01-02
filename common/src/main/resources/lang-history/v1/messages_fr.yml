@@ -1,41 +1,12 @@
-# OnArea - Définitions des messages en français
-
-lang-version: 1
-
-plugin:
-  enabled: "OnArea a été activé."
-  disabled: "OnArea a été désactivé."
-
 error:
-  player_only: "&cCette commande ne peut être exécutée que par des joueurs."
-  invalid_coords: "&cLes coordonnées doivent être des nombres."
-  pos_not_set: "&cVeuillez définir à la fois pos0 et pos1."
-  different_world: "&cpos0 et pos1 doivent être dans le même monde."
   id_exists: "&cErreur : L'ID de zone '{id}' existe déjà."
   area_not_found: "&cErreur : Zone '{id}' introuvable."
-
 command:
-  pos0_set_manual: "&aPoint 0 défini manuellement : {coords}"
-  pos1_set_manual: "&aPoint 1 défini manuellement : {coords}"
-  pos0_set_current: "&aPoint 0 défini à l'emplacement actuel : {coords}"
-  pos1_set_current: "&aPoint 1 défini à l'emplacement actuel : {coords}"
   create_usage: "&cUtilisation : /onarea create <ID> <nom d'affichage>"
   create_success: "&bZone '{id}' enregistrée avec succès."
   edit_usage: "&cUtilisation : /onarea edit <ID> <nouveau nom d'affichage>"
   edit_success: "&bNom d'affichage de la zone '{id}' mis à jour."
   delete_usage: "&cUtilisation : /onarea delete <ID>"
   delete_success: "&bZone '{id}' supprimée."
-  list_header: "&6=== Liste des zones enregistrées ==="
   debug_enabled: "&aDébug bordure de zone : &2ON"
   debug_disabled: "&aDébug bordure de zone : &cOFF"
-
-help:
-  header: "&6=== Commandes OnArea ==="
-  pos0: "&e/onarea pos0 &f- Définir le point de départ"
-  pos1: "&e/onarea pos1 &f- Définir le point d'arrivée"
-  create: "&e/onarea create <ID> <nom> &f- Créer une zone"
-  edit: "&e/onarea edit <ID> <nom> &f- Modifier le nom d'affichage"
-  delete: "&e/onarea delete <ID> &f- Supprimer une zone"
-  list: "&e/onarea list &f- Afficher la liste des zones"
-  lang: "&e/onarea lang <code> &f- Changer de langue (ex : fr, en)"
-  debug: "&e/onarea debug &f- Basculer l'affichage des bordures"

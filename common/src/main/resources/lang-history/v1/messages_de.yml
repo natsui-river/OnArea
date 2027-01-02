@@ -1,41 +1,10 @@
-# OnArea - Deutsche Nachrichtendefinitionen
-
-lang-version: 1
-
-plugin:
-  enabled: "OnArea wurde aktiviert."
-  disabled: "OnArea wurde deaktiviert."
-
 error:
-  player_only: "&cDieser Befehl kann nur von Spielern ausgeführt werden."
-  invalid_coords: "&cKoordinaten müssen Zahlen sein."
-  pos_not_set: "&cBitte lege sowohl pos0 als auch pos1 fest."
-  different_world: "&cpos0 und pos1 müssen in der gleichen Welt sein."
   id_exists: "&cFehler: Gebiets-ID '{id}' existiert bereits."
   area_not_found: "&cFehler: Gebiet '{id}' wurde nicht gefunden."
-
 command:
-  pos0_set_manual: "&aPunkt 0 manuell gesetzt: {coords}"
-  pos1_set_manual: "&aPunkt 1 manuell gesetzt: {coords}"
-  pos0_set_current: "&aPunkt 0 auf aktuellen Standort gesetzt: {coords}"
-  pos1_set_current: "&aPunkt 1 auf aktuellen Standort gesetzt: {coords}"
   create_usage: "&cVerwendung: /onarea create <ID> <Anzeigename>"
   create_success: "&bGebiet '{id}' wurde registriert."
   edit_usage: "&cVerwendung: /onarea edit <ID> <neuer Anzeigename>"
   edit_success: "&bAnzeigename des Gebiets '{id}' wurde aktualisiert."
   delete_usage: "&cVerwendung: /onarea delete <ID>"
   delete_success: "&bGebiet '{id}' wurde gelöscht."
-  list_header: "&6=== Liste der registrierten Gebiete ==="
-  debug_enabled: "&aGebietsrahmen-Debug: &2AN"
-  debug_disabled: "&aGebietsrahmen-Debug: &cAUS"
-
-help:
-  header: "&6=== OnArea-Befehle ==="
-  pos0: "&e/onarea pos0 &f- Startpunkt setzen"
-  pos1: "&e/onarea pos1 &f- Endpunkt setzen"
-  create: "&e/onarea create <ID> <Name> &f- Gebiet erstellen"
-  edit: "&e/onarea edit <ID> <Name> &f- Anzeigename ändern"
-  delete: "&e/onarea delete <ID> &f- Gebiet löschen"
-  list: "&e/onarea list &f- Gebietsliste anzeigen"
-  lang: "&e/onarea lang <Code> &f- Sprache ändern (z.B.: de, en)"
-  debug: "&e/onarea debug &f- Gebietsrahmen umschalten"

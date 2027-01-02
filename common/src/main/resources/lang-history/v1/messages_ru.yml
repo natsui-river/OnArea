@@ -1,41 +1,10 @@
-# OnArea - Определение сообщений на русском языке
-
-lang-version: 1
-
-plugin:
-  enabled: "OnArea включён."
-  disabled: "OnArea отключён."
-
 error:
-  player_only: "&cЭта команда доступна только игрокам."
-  invalid_coords: "&cКоординаты должны быть числами."
-  pos_not_set: "&cПожалуйста, установите как pos0, так и pos1."
-  different_world: "&cpos0 и pos1 должны находиться в одном мире."
   id_exists: "&cОшибка: ID области '{id}' уже существует."
   area_not_found: "&cОшибка: Область '{id}' не найдена."
-
 command:
-  pos0_set_manual: "&aТочка 0 установлена вручную: {coords}"
-  pos1_set_manual: "&aТочка 1 установлена вручную: {coords}"
-  pos0_set_current: "&aТочка 0 установлена в текущем местоположении: {coords}"
-  pos1_set_current: "&aТочка 1 установлена в текущем местоположении: {coords}"
   create_usage: "&cИспользование: /onarea create <ID> <отображаемое имя>"
   create_success: "&bОбласть '{id}' зарегистрирована."
   edit_usage: "&cИспользование: /onarea edit <ID> <новое отображаемое имя>"
   edit_success: "&bОтображаемое имя области '{id}' обновлено."
   delete_usage: "&cИспользование: /onarea delete <ID>"
   delete_success: "&bОбласть '{id}' удалена."
-  list_header: "&6=== Список зарегистрированных областей ==="
-  debug_enabled: "&aОтладка границ области: &2ВКЛ"
-  debug_disabled: "&aОтладка границ области: &cВЫКЛ"
-
-help:
-  header: "&6=== Команды OnArea ==="
-  pos0: "&e/onarea pos0 &f- Установить начальную точку"
-  pos1: "&e/onarea pos1 &f- Установить конечную точку"
-  create: "&e/onarea create <ID> <имя> &f- Создать область"
-  edit: "&e/onarea edit <ID> <имя> &f- Изменить отображаемое имя"
-  delete: "&e/onarea delete <ID> &f- Удалить область"
-  list: "&e/onarea list &f- Показать список областей"
-  lang: "&e/onarea lang <код> &f- Сменить язык (пр: ru, en)"
-  debug: "&e/onarea debug &f- Переключить отображение границ"

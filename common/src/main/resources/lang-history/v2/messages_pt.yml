@@ -1,61 +1,19 @@
-# OnArea - Definição de mensagens em português
-
-lang-version: 2
-
-plugin:
-  enabled: "OnArea foi ativado."
-  disabled: "OnArea foi desativado."
-
 error:
-  invalid_id: "&cOs IDs não podem conter '.' nem espaços."
-  point_not_found: "&cPonto '{id}' não encontrado."
-  no_point: "&cA área '{id}' não tem ponto vinculado."
-  not_linked: "&c'{point}' não está vinculado a '{area}'."
   player_not_found: "&cJogador não encontrado: {player}"
-  specify_player: "&cEspecifique um jogador."
-  no_permission: "&cVocê não tem permissão."
-  tp_failed: "&cNão foi possível teleportar {player}."
-  player_only: "&cEste comando só pode ser executado por jogadores."
-  invalid_coords: "&cAs coordenadas devem ser números."
-  pos_not_set: "&cPor favor, defina tanto o pos0 quanto o pos1."
-  different_world: "&cpos0 e pos1 devem estar no mesmo mundo."
   id_exists: "&cErro: O ID de área '{id}' já existe."
   area_not_found: "&cErro: Área '{id}' não encontrada."
-
 command:
   point_set: "&bPonto '{id}' salvo."
   point_deleted: "&bPonto '{id}' excluído."
-  point_list_header: "&6=== Lista de pontos ==="
   point_usage: "&cUso: /onarea point <set|delete|list|tp> [ID do ponto]"
   linked: "&b'{point}' vinculado a '{area}'."
   unlinked: "&b'{point}' desvinculado de '{area}'."
   link_usage: "&cUso: /onarea <link|unlink> <ID da área> <ID do ponto> [default]"
   tp_usage: "&cUso: /onarea tp <ID da área> [jogador]"
   tp_success: "&b{player} foi teleportado."
-  pos0_set_manual: "&aPonto 0 definido manualmente: {coords}"
-  pos1_set_manual: "&aPonto 1 definido manualmente: {coords}"
-  pos0_set_current: "&aPonto 0 definido na localização atual: {coords}"
-  pos1_set_current: "&aPonto 1 definido na localização atual: {coords}"
   create_usage: "&cUso: /onarea create <ID> <nome de exibição>"
   create_success: "&bÁrea '{id}' registrada com sucesso."
   edit_usage: "&cUso: /onarea edit <ID> <novo nome de exibição>"
   edit_success: "&bNome de exibição da área '{id}' atualizado."
   delete_usage: "&cUso: /onarea delete <ID>"
   delete_success: "&bÁrea '{id}' removida."
-  list_header: "&6=== Lista de áreas registradas ==="
-  debug_enabled: "&aDepuração de bordas: &2ON"
-  debug_disabled: "&aDepuração de bordas: &cOFF"
-
-help:
-  point: "&e/onarea point set <ID do ponto> [nome] &f- Salvar a posição atual como ponto"
-  link: "&e/onarea link <ID da área> <ID do ponto> [default] &f- Vincular um ponto a uma área"
-  tp: "&e/onarea tp <ID da área> [jogador] &f- Teleportar para uma área"
-  header: "&6=== Comandos do OnArea ==="
-  pos0: "&e/onarea pos0 &f- Definir ponto inicial"
-  pos1: "&e/onarea pos1 &f- Definir ponto final"
-  create: "&e/onarea create <ID> <nome> &f- Criar área"
-  edit: "&e/onarea edit <ID> <nome> &f- Alterar nome de exibição"
-  delete: "&e/onarea delete <ID> &f- Remover área"
-  list: "&e/onarea list &f- Exibir lista de áreas"
-  lang: "&e/onarea lang <código> &f- Mudar idioma (ex: pt, en)"
-  debug: "&e/onarea debug &f- Alternar exibição de bordas"

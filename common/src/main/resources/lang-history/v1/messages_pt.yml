@@ -1,41 +1,10 @@
-# OnArea - Definição de mensagens em português
-
-lang-version: 1
-
-plugin:
-  enabled: "OnArea foi ativado."
-  disabled: "OnArea foi desativado."
-
 error:
-  player_only: "&cEste comando só pode ser executado por jogadores."
-  invalid_coords: "&cAs coordenadas devem ser números."
-  pos_not_set: "&cPor favor, defina tanto o pos0 quanto o pos1."
-  different_world: "&cpos0 e pos1 devem estar no mesmo mundo."
   id_exists: "&cErro: O ID de área '{id}' já existe."
   area_not_found: "&cErro: Área '{id}' não encontrada."
-
 command:
-  pos0_set_manual: "&aPonto 0 definido manualmente: {coords}"
-  pos1_set_manual: "&aPonto 1 definido manualmente: {coords}"
-  pos0_set_current: "&aPonto 0 definido na localização atual: {coords}"
-  pos1_set_current: "&aPonto 1 definido na localização atual: {coords}"
   create_usage: "&cUso: /onarea create <ID> <nome de exibição>"
   create_success: "&bÁrea '{id}' registrada com sucesso."
   edit_usage: "&cUso: /onarea edit <ID> <novo nome de exibição>"
   edit_success: "&bNome de exibição da área '{id}' atualizado."
   delete_usage: "&cUso: /onarea delete <ID>"
   delete_success: "&bÁrea '{id}' removida."
-  list_header: "&6=== Lista de áreas registradas ==="
-  debug_enabled: "&aDepuração de bordas: &2ON"
-  debug_disabled: "&aDepuração de bordas: &cOFF"
-
-help:
-  header: "&6=== Comandos do OnArea ==="
-  pos0: "&e/onarea pos0 &f- Definir ponto inicial"
-  pos1: "&e/onarea pos1 &f- Definir ponto final"
-  create: "&e/onarea create <ID> <nome> &f- Criar área"
-  edit: "&e/onarea edit <ID> <nome> &f- Alterar nome de exibição"
-  delete: "&e/onarea delete <ID> &f- Remover área"
-  list: "&e/onarea list &f- Exibir lista de áreas"
-  lang: "&e/onarea lang <código> &f- Mudar idioma (ex: pt, en)"
-  debug: "&e/onarea debug &f- Alternar exibição de bordas"
