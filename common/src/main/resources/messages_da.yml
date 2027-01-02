@@ -1,6 +1,6 @@
 # OnArea - Dansk
 
-lang-version: 5
+lang-version: 6
 
 plugin:
   enabled: "OnArea er blevet aktiveret."
@@ -55,6 +55,7 @@ help:
   point: "&e/onarea point set <punkt-ID> [visningsnavn] &f- Gem nuværende placering som punkt"
   link: "&e/onarea link <område-ID> <punkt-ID> [default] &f- Knyt et punkt til et område"
   tp: "&e/onarea tp <område-ID> [spiller] &f- Teleportér til et område"
+  reload: "&e/onarea reload &f- Genindlæs indstillinger og filer"
   header: "&6=== OnArea-kommandoer ==="
   pos0: "&e/onarea pos0 &f- Angiv startpunkt"
   pos1: "&e/onarea pos1 &f- Angiv slutpunkt"
@@ -74,3 +75,7 @@ lang:
   current: "&eNuværende sprog: &f{locale} &7({source})"
   auto: "automatisk"
   manual: "manuelt"
+
+reload:
+  done: "&aGenindlæst."
+  failed: "&cKunne ikke læse {file}. Intet blev ændret."

@@ -1,6 +1,6 @@
 # OnArea - Tiếng Việt
 
-lang-version: 5
+lang-version: 6
 
 plugin:
   enabled: "Đã bật OnArea."
@@ -55,6 +55,7 @@ help:
   point: "&e/onarea point set <ID điểm> [tên hiển thị] &f- Lưu vị trí hiện tại thành điểm"
   link: "&e/onarea link <ID khu vực> <ID điểm> [default] &f- Liên kết điểm với khu vực"
   tp: "&e/onarea tp <ID khu vực> [người chơi] &f- Dịch chuyển đến khu vực"
+  reload: "&e/onarea reload &f- Tải lại cài đặt và tệp"
   header: "&6=== Lệnh OnArea ==="
   pos0: "&e/onarea pos0 &f- Đặt điểm bắt đầu"
   pos1: "&e/onarea pos1 &f- Đặt điểm kết thúc"
@@ -74,3 +75,7 @@ lang:
   current: "&eNgôn ngữ hiện tại: &f{locale} &7({source})"
   auto: "tự động"
   manual: "thủ công"
+
+reload:
+  done: "&aĐã tải lại."
+  failed: "&cKhông thể đọc {file}. Không có gì thay đổi."

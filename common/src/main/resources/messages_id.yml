@@ -1,6 +1,6 @@
 # OnArea - Bahasa Indonesia
 
-lang-version: 5
+lang-version: 6
 
 plugin:
   enabled: "OnArea telah diaktifkan."
@@ -55,6 +55,7 @@ help:
   point: "&e/onarea point set <ID titik> [nama tampilan] &f- Simpan lokasi saat ini sebagai titik"
   link: "&e/onarea link <ID area> <ID titik> [default] &f- Tautkan titik ke area"
   tp: "&e/onarea tp <ID area> [pemain] &f- Teleportasi ke area"
+  reload: "&e/onarea reload &f- Muat ulang pengaturan dan berkas"
   header: "&6=== Perintah OnArea ==="
   pos0: "&e/onarea pos0 &f- Atur titik awal"
   pos1: "&e/onarea pos1 &f- Atur titik akhir"
@@ -74,3 +75,7 @@ lang:
   current: "&eBahasa saat ini: &f{locale} &7({source})"
   auto: "otomatis"
   manual: "manual"
+
+reload:
+  done: "&aBerhasil dimuat ulang."
+  failed: "&cTidak dapat membaca {file}. Tidak ada yang diubah."

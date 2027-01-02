@@ -1,6 +1,6 @@
 # OnArea - Malti
 
-lang-version: 5
+lang-version: 6
 
 plugin:
   enabled: "OnArea ġie attivat."
@@ -55,6 +55,7 @@ help:
   point: "&e/onarea point set <ID tal-punt> [isem muri] &f- Issejvja l-post attwali bħala punt"
   link: "&e/onarea link <ID taż-żona> <ID tal-punt> [default] &f- Orbot punt ma' żona"
   tp: "&e/onarea tp <ID taż-żona> [plejer] &f- Ittelitrasporta għal żona"
+  reload: "&e/onarea reload &f- Erġa' għabbi s-settings u l-fajls"
   header: "&6=== Kmandi ta' OnArea ==="
   pos0: "&e/onarea pos0 &f- Issettja l-punt tal-bidu"
   pos1: "&e/onarea pos1 &f- Issettja l-punt tat-tmiem"
@@ -74,3 +75,7 @@ lang:
   current: "&eLingwa attwali: &f{locale} &7({source})"
   auto: "awtomatika"
   manual: "manwali"
+
+reload:
+  done: "&aReġa' ġie mgħobbi."
+  failed: "&cMa setax jinqara {file}. Xejn ma nbidel."

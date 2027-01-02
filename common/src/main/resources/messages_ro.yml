@@ -1,6 +1,6 @@
 # OnArea - Română
 
-lang-version: 5
+lang-version: 6
 
 plugin:
   enabled: "OnArea a fost activat."
@@ -55,6 +55,7 @@ help:
   point: "&e/onarea point set <ID punct> [nume afișat] &f- Salvează poziția curentă ca punct"
   link: "&e/onarea link <ID zonă> <ID punct> [default] &f- Asociază un punct cu o zonă"
   tp: "&e/onarea tp <ID zonă> [jucător] &f- Teleportează-te într-o zonă"
+  reload: "&e/onarea reload &f- Reîncarcă setările și fișierele"
   header: "&6=== Comenzi OnArea ==="
   pos0: "&e/onarea pos0 &f- Setează punctul de început"
   pos1: "&e/onarea pos1 &f- Setează punctul de sfârșit"
@@ -74,3 +75,7 @@ lang:
   current: "&eLimba curentă: &f{locale} &7({source})"
   auto: "automat"
   manual: "manual"
+
+reload:
+  done: "&aReîncărcat."
+  failed: "&cNu s-a putut citi {file}. Nu s-a modificat nimic."

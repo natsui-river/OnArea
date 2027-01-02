@@ -1,6 +1,6 @@
 # OnArea - Suomi
 
-lang-version: 5
+lang-version: 6
 
 plugin:
   enabled: "OnArea on otettu käyttöön."
@@ -55,6 +55,7 @@ help:
   point: "&e/onarea point set <pisteen ID> [näyttönimi] &f- Tallenna nykyinen sijainti pisteeksi"
   link: "&e/onarea link <alueen ID> <pisteen ID> [default] &f- Linkitä piste alueeseen"
   tp: "&e/onarea tp <alueen ID> [pelaaja] &f- Teleporttaa alueelle"
+  reload: "&e/onarea reload &f- Lataa asetukset ja tiedostot uudelleen"
   header: "&6=== OnArea-komennot ==="
   pos0: "&e/onarea pos0 &f- Aseta aloituspiste"
   pos1: "&e/onarea pos1 &f- Aseta loppupiste"
@@ -74,3 +75,7 @@ lang:
   current: "&eNykyinen kieli: &f{locale} &7({source})"
   auto: "automaattinen"
   manual: "käsin valittu"
+
+reload:
+  done: "&aLadattu uudelleen."
+  failed: "&cTiedostoa {file} ei voitu lukea. Mitään ei muutettu."

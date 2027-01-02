@@ -1,6 +1,6 @@
 # OnArea - Deutsche Nachrichtendefinitionen
 
-lang-version: 5
+lang-version: 6
 
 plugin:
   enabled: "OnArea wurde aktiviert."
@@ -55,6 +55,7 @@ help:
   point: "&e/onarea point set <Punkt-ID> [Name] &f- Aktuelle Position als Punkt speichern"
   link: "&e/onarea link <Gebiets-ID> <Punkt-ID> [default] &f- Punkt mit Gebiet verknüpfen"
   tp: "&e/onarea tp <Gebiets-ID> [Spieler] &f- Zu einem Gebiet teleportieren"
+  reload: "&e/onarea reload &f- Einstellungen und Dateien neu laden"
   header: "&6=== OnArea-Befehle ==="
   pos0: "&e/onarea pos0 &f- Startpunkt setzen"
   pos1: "&e/onarea pos1 &f- Endpunkt setzen"
@@ -74,3 +75,7 @@ lang:
   current: "&eAktuelle Sprache: &f{locale} &7({source})"
   auto: "automatisch"
   manual: "manuell"
+
+reload:
+  done: "&aNeu geladen."
+  failed: "&c{file} konnte nicht gelesen werden. Nichts wurde geändert."

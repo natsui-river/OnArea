@@ -1,6 +1,6 @@
 # OnArea - Slovenčina
 
-lang-version: 5
+lang-version: 6
 
 plugin:
   enabled: "Plugin OnArea bol zapnutý."
@@ -55,6 +55,7 @@ help:
   point: "&e/onarea point set <ID bodu> [zobrazovaný názov] &f- Uložiť aktuálnu pozíciu ako bod"
   link: "&e/onarea link <ID oblasti> <ID bodu> [default] &f- Prepojiť bod s oblasťou"
   tp: "&e/onarea tp <ID oblasti> [hráč] &f- Teleportovať do oblasti"
+  reload: "&e/onarea reload &f- Znovu načíta nastavenia a súbory"
   header: "&6=== Príkazy OnArea ==="
   pos0: "&e/onarea pos0 &f- Nastaviť počiatočný bod"
   pos1: "&e/onarea pos1 &f- Nastaviť koncový bod"
@@ -74,3 +75,7 @@ lang:
   current: "&eAktuálny jazyk: &f{locale} &7({source})"
   auto: "automaticky"
   manual: "ručne"
+
+reload:
+  done: "&aZnovu načítané."
+  failed: "&cSúbor {file} sa nedá prečítať. Nič sa nezmenilo."

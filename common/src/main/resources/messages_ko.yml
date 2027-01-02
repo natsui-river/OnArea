@@ -1,6 +1,6 @@
 # OnArea - 한국어 메시지 정의
 
-lang-version: 5
+lang-version: 6
 
 plugin:
   enabled: "OnArea가 활성화되었습니다."
@@ -55,6 +55,7 @@ help:
   point: "&e/onarea point set <지점ID> [표시 이름] &f- 현재 위치를 지점으로 저장"
   link: "&e/onarea link <구역ID> <지점ID> [default] &f- 구역에 지점 연결"
   tp: "&e/onarea tp <구역ID> [플레이어] &f- 구역으로 텔레포트"
+  reload: "&e/onarea reload &f- 설정과 파일 다시 불러오기"
   header: "&6=== OnArea 명령어 ==="
   pos0: "&e/onarea pos0 &f- 시작 지점 설정"
   pos1: "&e/onarea pos1 &f- 끝 지점 설정"
@@ -74,3 +75,7 @@ lang:
   current: "&e현재 언어: &f{locale} &7({source})"
   auto: "자동"
   manual: "수동"
+
+reload:
+  done: "&a다시 불러왔습니다."
+  failed: "&c{file}을(를) 읽을 수 없습니다. 아무것도 변경되지 않았습니다."

@@ -52,6 +52,15 @@ public class AreaRepository<A extends AreaData> {
         }
     }
 
+    public synchronized void reload() {
+        ConfigFile latest = platform.loadYaml(file);
+        Map<String, A> next = new java.util.HashMap<>();
+        for (A value : AreaStore.read(latest, factory)) next.put(value.getId().toLowerCase(), value);
+        this.config = latest;
+        areas.keySet().retainAll(next.keySet());
+        areas.putAll(next);
+    }
+
     public void put(A area) {
         areas.put(area.getId().toLowerCase(), area);
         save();

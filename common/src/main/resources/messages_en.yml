@@ -1,6 +1,6 @@
 # OnArea - English message definitions
 
-lang-version: 5
+lang-version: 6
 
 plugin:
   enabled: "OnArea has been enabled."
@@ -55,6 +55,7 @@ help:
   point: "&e/onarea point set <point ID> [display name] &f- Save current location as a point"
   link: "&e/onarea link <area ID> <point ID> [default] &f- Link a point to an area"
   tp: "&e/onarea tp <area ID> [player] &f- Teleport to an area"
+  reload: "&e/onarea reload &f- Reload settings and files"
   header: "&6=== OnArea Commands ==="
   pos0: "&e/onarea pos0 &f- Set starting point"
   pos1: "&e/onarea pos1 &f- Set ending point"
@@ -74,3 +75,7 @@ lang:
   current: "&eCurrent language: &f{locale} &7({source})"
   auto: "auto"
   manual: "manual"
+
+reload:
+  done: "&aReloaded."
+  failed: "&cCould not read {file}. Nothing was changed."

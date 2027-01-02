@@ -39,10 +39,14 @@ public class OnAreaCommandHandler<A extends AreaData, P extends PointData> {
     // プレイヤーごとの選択座標（[0] = pos0, [1] = pos1）
     private final Map<UUID, Position[]> selections = new ConcurrentHashMap<>();
 
+    private final java.util.function.Supplier<String> reloader;
+
     public OnAreaCommandHandler(Platform platform, ServerView server, AreaService<A, P> service,
                                 MessageManager msg, PlayerLocaleManager localeManager,
                                 DebugModeManager debugModes, AreaDebugRenderer debugRenderer,
-                                BiFunction<PlayerActor, String, CompletableFuture<Boolean>> teleporter) {
+                                BiFunction<PlayerActor, String, CompletableFuture<Boolean>> teleporter,
+                                java.util.function.Supplier<String> reloader) {
+        this.reloader = reloader;
         this.platform = platform;
         this.server = server;
         this.service = service;
@@ -65,6 +69,7 @@ public class OnAreaCommandHandler<A extends AreaData, P extends PointData> {
 
         // コンソールやコマンドブロックからも実行できるもの
         switch (subCommand) {
+            case "reload": handleReload(sender); return;
             case "edit": handleEdit(sender, args); return;
             case "delete": handleDelete(sender, args); return;
             case "actionbar": handleActionBar(sender, args); return;
@@ -96,6 +101,15 @@ public class OnAreaCommandHandler<A extends AreaData, P extends PointData> {
 
     private void send(CommandActor sender, String key, String... replacements) {
         sender.sendMessage(msg.get(localeManager.localeOf(sender), key, replacements));
+    }
+
+    private void handleReload(CommandActor sender) {
+        String failed = reloader.get();
+        if (failed == null) {
+            send(sender, "reload.done");
+        } else {
+            send(sender, "reload.failed", "file", failed);
+        }
     }
 
     private void handlePoint(CommandActor sender, String[] args) {
@@ -377,7 +391,7 @@ public class OnAreaCommandHandler<A extends AreaData, P extends PointData> {
         if (args.length == 1) {
             List<String> subCommands = admin ? Arrays.asList(
                     "pos0", "pos1", "create", "edit", "delete", "actionbar", "list", "lang", "debug",
-                    "point", "link", "unlink", "tp")
+                    "point", "link", "unlink", "tp", "reload")
                     : Collections.singletonList("tp");
             Completions.partial(args[0], subCommands, completions);
 
@@ -443,6 +457,7 @@ public class OnAreaCommandHandler<A extends AreaData, P extends PointData> {
         send(player, "help.point");
         send(player, "help.link");
         send(player, "help.tp");
+        send(player, "help.reload");
     }
 
     private String formatLoc(Position loc) {

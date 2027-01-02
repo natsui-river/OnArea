@@ -1,6 +1,6 @@
 # OnArea - Lietuvių
 
-lang-version: 5
+lang-version: 6
 
 plugin:
   enabled: "OnArea įjungtas."
@@ -55,6 +55,7 @@ help:
   point: "&e/onarea point set <taško ID> [rodomas pavadinimas] &f- Išsaugoti dabartinę vietą kaip tašką"
   link: "&e/onarea link <srities ID> <taško ID> [default] &f- Susieti tašką su sritimi"
   tp: "&e/onarea tp <srities ID> [žaidėjas] &f- Teleportuotis į sritį"
+  reload: "&e/onarea reload &f- Iš naujo įkelti nustatymus ir failus"
   header: "&6=== OnArea komandos ==="
   pos0: "&e/onarea pos0 &f- Nustatyti pradžios tašką"
   pos1: "&e/onarea pos1 &f- Nustatyti pabaigos tašką"
@@ -74,3 +75,7 @@ lang:
   current: "&eDabartinė kalba: &f{locale} &7({source})"
   auto: "automatinė"
   manual: "rankinė"
+
+reload:
+  done: "&aĮkelta iš naujo."
+  failed: "&cNepavyko perskaityti {file}. Niekas nepakeista."

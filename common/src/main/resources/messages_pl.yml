@@ -1,6 +1,6 @@
 # OnArea - Polski
 
-lang-version: 5
+lang-version: 6
 
 plugin:
   enabled: "Wtyczka OnArea została włączona."
@@ -55,6 +55,7 @@ help:
   point: "&e/onarea point set <ID punktu> [nazwa wyświetlana] &f- Zapisz bieżące położenie jako punkt"
   link: "&e/onarea link <ID obszaru> <ID punktu> [default] &f- Powiąż punkt z obszarem"
   tp: "&e/onarea tp <ID obszaru> [gracz] &f- Teleportuj do obszaru"
+  reload: "&e/onarea reload &f- Przeładuj ustawienia i pliki"
   header: "&6=== Komendy OnArea ==="
   pos0: "&e/onarea pos0 &f- Ustaw punkt początkowy"
   pos1: "&e/onarea pos1 &f- Ustaw punkt końcowy"
@@ -74,3 +75,7 @@ lang:
   current: "&eBieżący język: &f{locale} &7({source})"
   auto: "automatycznie"
   manual: "ręcznie"
+
+reload:
+  done: "&aPrzeładowano."
+  failed: "&cNie można odczytać {file}. Nic nie zostało zmienione."

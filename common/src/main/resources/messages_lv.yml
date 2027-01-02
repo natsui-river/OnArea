@@ -1,6 +1,6 @@
 # OnArea - Latviešu
 
-lang-version: 5
+lang-version: 6
 
 plugin:
   enabled: "OnArea ir ieslēgts."
@@ -55,6 +55,7 @@ help:
   point: "&e/onarea point set <punkta ID> [attēlojamais nosaukums] &f- Saglabāt pašreizējo vietu kā punktu"
   link: "&e/onarea link <apgabala ID> <punkta ID> [default] &f- Piesaistīt punktu apgabalam"
   tp: "&e/onarea tp <apgabala ID> [spēlētājs] &f- Teleportēties uz apgabalu"
+  reload: "&e/onarea reload &f- Pārlādēt iestatījumus un failus"
   header: "&6=== OnArea komandas ==="
   pos0: "&e/onarea pos0 &f- Iestatīt sākumpunktu"
   pos1: "&e/onarea pos1 &f- Iestatīt beigu punktu"
@@ -74,3 +75,7 @@ lang:
   current: "&ePašreizējā valoda: &f{locale} &7({source})"
   auto: "automātiski"
   manual: "manuāli"
+
+reload:
+  done: "&aPārlādēts."
+  failed: "&cNeizdevās nolasīt {file}. Nekas netika mainīts."

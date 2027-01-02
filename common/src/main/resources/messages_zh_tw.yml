@@ -1,6 +1,6 @@
 # OnArea - 中文（繁體）
 
-lang-version: 5
+lang-version: 6
 
 plugin:
   enabled: "OnArea 已啟用。"
@@ -55,6 +55,7 @@ help:
   point: "&e/onarea point set <座標點ID> [顯示名稱] &f- 將目前位置儲存為座標點"
   link: "&e/onarea link <區域ID> <座標點ID> [default] &f- 將座標點連結到區域"
   tp: "&e/onarea tp <區域ID> [玩家] &f- 傳送到區域"
+  reload: "&e/onarea reload &f- 重新載入設定和檔案"
   header: "&6=== OnArea 指令 ==="
   pos0: "&e/onarea pos0 &f- 設定起點"
   pos1: "&e/onarea pos1 &f- 設定終點"
@@ -74,3 +75,7 @@ lang:
   current: "&e目前語言：&f{locale} &7({source})"
   auto: "自動"
   manual: "手動"
+
+reload:
+  done: "&a已重新載入。"
+  failed: "&c無法讀取 {file}。未做任何變更。"

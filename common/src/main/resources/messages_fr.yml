@@ -1,6 +1,6 @@
 # OnArea - Définitions des messages en français
 
-lang-version: 5
+lang-version: 6
 
 plugin:
   enabled: "OnArea a été activé."
@@ -55,6 +55,7 @@ help:
   point: "&e/onarea point set <ID de point> [nom] &f- Enregistrer la position actuelle comme point"
   link: "&e/onarea link <ID de zone> <ID de point> [default] &f- Lier un point à une zone"
   tp: "&e/onarea tp <ID de zone> [joueur] &f- Se téléporter vers une zone"
+  reload: "&e/onarea reload &f- Recharger la configuration et les fichiers"
   header: "&6=== Commandes OnArea ==="
   pos0: "&e/onarea pos0 &f- Définir le point de départ"
   pos1: "&e/onarea pos1 &f- Définir le point d'arrivée"
@@ -74,3 +75,7 @@ lang:
   current: "&eLangue actuelle : &f{locale} &7({source})"
   auto: "automatique"
   manual: "manuelle"
+
+reload:
+  done: "&aRechargement terminé."
+  failed: "&cImpossible de lire {file}. Rien n'a été modifié."

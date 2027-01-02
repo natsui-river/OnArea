@@ -1,6 +1,6 @@
 # OnArea - Български
 
-lang-version: 5
+lang-version: 6
 
 plugin:
   enabled: "OnArea беше включен."
@@ -55,6 +55,7 @@ help:
   point: "&e/onarea point set <ID на точка> [показвано име] &f- Запазване на текущата позиция като точка"
   link: "&e/onarea link <ID на зона> <ID на точка> [default] &f- Свързване на точка със зона"
   tp: "&e/onarea tp <ID на зона> [играч] &f- Телепортиране до зона"
+  reload: "&e/onarea reload &f- Презареждане на настройките и файловете"
   header: "&6=== Команди на OnArea ==="
   pos0: "&e/onarea pos0 &f- Задаване на начална точка"
   pos1: "&e/onarea pos1 &f- Задаване на крайна точка"
@@ -74,3 +75,7 @@ lang:
   current: "&eТекущ език: &f{locale} &7({source})"
   auto: "автоматично"
   manual: "ръчно"
+
+reload:
+  done: "&aПрезареждането приключи."
+  failed: "&c{file} не може да бъде прочетен. Нищо не е променено."

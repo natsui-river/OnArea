@@ -1,6 +1,6 @@
 # OnArea - Српски
 
-lang-version: 5
+lang-version: 6
 
 plugin:
   enabled: "OnArea је омогућен."
@@ -55,6 +55,7 @@ help:
   point: "&e/onarea point set <ID тачке> [приказано име] &f- Сачувај тренутну локацију као тачку"
   link: "&e/onarea link <ID области> <ID тачке> [default] &f- Повежи тачку са облашћу"
   tp: "&e/onarea tp <ID области> [играч] &f- Телепортуј се у област"
+  reload: "&e/onarea reload &f- Поново учитај подешавања и датотеке"
   header: "&6=== Команде OnArea ==="
   pos0: "&e/onarea pos0 &f- Постави почетну тачку"
   pos1: "&e/onarea pos1 &f- Постави крајњу тачку"
@@ -74,3 +75,7 @@ lang:
   current: "&eТренутни језик: &f{locale} &7({source})"
   auto: "аутоматски"
   manual: "ручно"
+
+reload:
+  done: "&aПоново учитано."
+  failed: "&cНије могуће прочитати {file}. Ништа није промењено."

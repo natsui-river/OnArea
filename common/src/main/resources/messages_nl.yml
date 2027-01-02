@@ -1,6 +1,6 @@
 # OnArea - Nederlands
 
-lang-version: 5
+lang-version: 6
 
 plugin:
   enabled: "OnArea is ingeschakeld."
@@ -55,6 +55,7 @@ help:
   point: "&e/onarea point set <punt-ID> [weergavenaam] &f- Huidige locatie als punt opslaan"
   link: "&e/onarea link <gebied-ID> <punt-ID> [default] &f- Een punt aan een gebied koppelen"
   tp: "&e/onarea tp <gebied-ID> [speler] &f- Naar een gebied teleporteren"
+  reload: "&e/onarea reload &f- Instellingen en bestanden opnieuw laden"
   header: "&6=== OnArea-commando's ==="
   pos0: "&e/onarea pos0 &f- Beginpunt instellen"
   pos1: "&e/onarea pos1 &f- Eindpunt instellen"
@@ -74,3 +75,7 @@ lang:
   current: "&eHuidige taal: &f{locale} &7({source})"
   auto: "automatisch"
   manual: "handmatig"
+
+reload:
+  done: "&aOpnieuw geladen."
+  failed: "&cKan {file} niet lezen. Er is niets gewijzigd."

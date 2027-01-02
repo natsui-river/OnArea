@@ -1,6 +1,6 @@
 # OnArea - 中文（简体）消息定义
 
-lang-version: 5
+lang-version: 6
 
 plugin:
   enabled: "OnArea 已启用。"
@@ -55,6 +55,7 @@ help:
   point: "&e/onarea point set <坐标点ID> [显示名] &f- 将当前位置保存为坐标点"
   link: "&e/onarea link <区域ID> <坐标点ID> [default] &f- 将坐标点关联到区域"
   tp: "&e/onarea tp <区域ID> [玩家] &f- 传送到区域"
+  reload: "&e/onarea reload &f- 重新加载设置和文件"
   header: "&6=== OnArea 命令 ==="
   pos0: "&e/onarea pos0 &f- 设置起点"
   pos1: "&e/onarea pos1 &f- 设置终点"
@@ -74,3 +75,7 @@ lang:
   current: "&e当前语言: &f{locale} &7({source})"
   auto: "自动"
   manual: "手动"
+
+reload:
+  done: "&a已重新加载。"
+  failed: "&c无法读取 {file}。未做任何更改。"

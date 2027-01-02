@@ -1,6 +1,6 @@
 # OnArea - Italiano
 
-lang-version: 5
+lang-version: 6
 
 plugin:
   enabled: "OnArea è stato abilitato."
@@ -55,6 +55,7 @@ help:
   point: "&e/onarea point set <ID punto> [nome visualizzato] &f- Salva la posizione attuale come punto"
   link: "&e/onarea link <ID area> <ID punto> [default] &f- Collega un punto a un'area"
   tp: "&e/onarea tp <ID area> [giocatore] &f- Teletrasportati in un'area"
+  reload: "&e/onarea reload &f- Ricarica impostazioni e file"
   header: "&6=== Comandi di OnArea ==="
   pos0: "&e/onarea pos0 &f- Imposta il punto iniziale"
   pos1: "&e/onarea pos1 &f- Imposta il punto finale"
@@ -74,3 +75,7 @@ lang:
   current: "&eLingua attuale: &f{locale} &7({source})"
   auto: "automatica"
   manual: "manuale"
+
+reload:
+  done: "&aRicaricamento completato."
+  failed: "&cImpossibile leggere {file}. Non è stato modificato nulla."

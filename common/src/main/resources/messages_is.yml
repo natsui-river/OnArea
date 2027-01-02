@@ -1,6 +1,6 @@
 # OnArea - Íslenska
 
-lang-version: 5
+lang-version: 6
 
 plugin:
   enabled: "OnArea hefur verið virkjað."
@@ -55,6 +55,7 @@ help:
   point: "&e/onarea point set <auðkenni punkts> [birtingarnafn] &f- Vista núverandi staðsetningu sem punkt"
   link: "&e/onarea link <auðkenni svæðis> <auðkenni punkts> [default] &f- Tengja punkt við svæði"
   tp: "&e/onarea tp <auðkenni svæðis> [spilari] &f- Fjarflytja á svæði"
+  reload: "&e/onarea reload &f- Endurhlaða stillingum og skrám"
   header: "&6=== OnArea skipanir ==="
   pos0: "&e/onarea pos0 &f- Stilla upphafspunkt"
   pos1: "&e/onarea pos1 &f- Stilla endapunkt"
@@ -74,3 +75,7 @@ lang:
   current: "&eNúverandi tungumál: &f{locale} &7({source})"
   auto: "sjálfvirkt"
   manual: "handvirkt"
+
+reload:
+  done: "&aEndurhlaðið."
+  failed: "&cEkki tókst að lesa {file}. Engu var breytt."

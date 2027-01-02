@@ -1,6 +1,6 @@
 # OnArea - Gaeilge
 
-lang-version: 5
+lang-version: 6
 
 plugin:
   enabled: "Cumasaíodh OnArea."
@@ -55,6 +55,7 @@ help:
   point: "&e/onarea point set <ID pointe> [ainm taispeána] &f- Sábháil an suíomh reatha mar phointe"
   link: "&e/onarea link <ID limistéir> <ID pointe> [default] &f- Nasc pointe le limistéar"
   tp: "&e/onarea tp <ID limistéir> [imreoir] &f- Teileapórtáil chuig limistéar"
+  reload: "&e/onarea reload &f- Athlódáil socruithe agus comhaid"
   header: "&6=== Orduithe OnArea ==="
   pos0: "&e/onarea pos0 &f- Socraigh an pointe tosaigh"
   pos1: "&e/onarea pos1 &f- Socraigh an pointe deiridh"
@@ -74,3 +75,7 @@ lang:
   current: "&eTeanga reatha: &f{locale} &7({source})"
   auto: "uathoibríoch"
   manual: "de láimh"
+
+reload:
+  done: "&aAthlódáladh é."
+  failed: "&cNíorbh fhéidir {file} a léamh. Níor athraíodh aon rud."

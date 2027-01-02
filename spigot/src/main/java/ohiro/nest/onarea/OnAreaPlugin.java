@@ -1,5 +1,7 @@
 package ohiro.nest.onarea;
 
+import java.io.IOException;
+import java.io.File;
 import ohiro.nest.onarea.actionbar.ActionBarManager;
 import ohiro.nest.onarea.actionbar.BukkitActionBarOutput;
 import ohiro.nest.onarea.api.OnAreaAPI;
@@ -127,7 +129,25 @@ public final class OnAreaPlugin extends JavaPlugin {
         OnAreaCommand onAreaCommand = new OnAreaCommand(new OnAreaCommandHandler<>(
                 platform, server, areaService, this.messageManager, localeManager,
                 debugModes, this.areaDebugRenderer,
-                (player, pointId) -> service.teleportToPoint(handle(player), pointId)));
+                (player, pointId) -> service.teleportToPoint(handle(player), pointId),
+                () -> {
+                    String failed = findUnreadable(platform);
+                    if (failed != null) return failed;
+                    saveDefaultConfig();
+                    reloadConfig();
+                    new ConfigMigrator(getLogger(), new BukkitConfigHost(this)).migrateIfNeeded();
+                    messageManager.reload(getConfig().getString("language", "auto"));
+                    areas.reload();
+                    points.reload();
+                    actionBarManager.reload(new BukkitConfig(getConfig()));
+                    for (Player online : getServer().getOnlinePlayers()) {
+                        schedulerWrapper.runTaskForEntity(this, online, () -> {
+                            tracker.invalidateDisplay(online.getUniqueId());
+                            Tracking.update(tracker, online, online.getLocation());
+                        });
+                    }
+                    return null;
+                }));
         getCommand("onarea").setExecutor(onAreaCommand);
         getCommand("onarea").setTabCompleter(onAreaCommand);
 
@@ -155,6 +175,21 @@ public final class OnAreaPlugin extends JavaPlugin {
             String locale = messageManager.getServerLocale();
             getLogger().info(messageManager.get(locale, "plugin.disabled"));
         }
+    }
+
+    private static String findUnreadable(Platform platform) {
+        File[] files = platform.dataFolder().listFiles((dir, name) -> name.equals("config.yml") || name.equals("areas.yml")
+                || name.equals("points.yml") || name.startsWith("messages_") && name.endsWith(".yml"));
+        if (files == null) return null;
+        for (File file : files) {
+            try {
+                platform.loadYamlStrict(file);
+            } catch (IOException e) {
+                platform.logger().warning(file.getName() + ": " + e.getMessage());
+                return file.getName();
+            }
+        }
+        return null;
     }
 
     private static Player handle(PlayerActor player) {

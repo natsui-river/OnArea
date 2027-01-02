@@ -1,6 +1,6 @@
 # OnArea - 日本語メッセージ定義
 
-lang-version: 5
+lang-version: 6
 
 plugin:
   enabled: "OnAreaが有効になりました。"
@@ -55,6 +55,7 @@ help:
   point: "&e/onarea point set <ポイントID> [表示名] &f- 現在地をポイント登録"
   link: "&e/onarea link <エリアID> <ポイントID> [default] &f- エリアにポイントを紐づけ"
   tp: "&e/onarea tp <エリアID> [プレイヤー] &f- エリアへテレポート"
+  reload: "&e/onarea reload &f- 設定とファイルを再読み込み"
   header: "&6=== OnArea コマンド ==="
   pos0: "&e/onarea pos0 &f- 始点を設定"
   pos1: "&e/onarea pos1 &f- 終点を設定"
@@ -74,3 +75,7 @@ lang:
   current: "&e現在の言語: &f{locale} &7({source})"
   auto: "自動"
   manual: "手動"
+
+reload:
+  done: "&a再読み込みしました。"
+  failed: "&c{file} を読み込めません。何も変更していません。"

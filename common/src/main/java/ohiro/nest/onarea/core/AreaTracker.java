@@ -49,6 +49,10 @@ public class AreaTracker<A extends AreaData> {
         if (move.entered != null) events.entered(player, move.entered);
     }
 
+    public void invalidateDisplay(UUID uuid) {
+        presence.invalidateDisplay(uuid);
+    }
+
     public A getCurrent(UUID uuid) {
         return presence.getCurrent(uuid);
     }

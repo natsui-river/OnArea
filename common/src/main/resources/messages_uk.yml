@@ -1,6 +1,6 @@
 # OnArea - Українська
 
-lang-version: 5
+lang-version: 6
 
 plugin:
   enabled: "OnArea увімкнено."
@@ -55,6 +55,7 @@ help:
   point: "&e/onarea point set <ID точки> [відображувана назва] &f- Зберегти поточну позицію як точку"
   link: "&e/onarea link <ID області> <ID точки> [default] &f- Прив'язати точку до області"
   tp: "&e/onarea tp <ID області> [гравець] &f- Телепортуватися в область"
+  reload: "&e/onarea reload &f- Перезавантажити налаштування та файли"
   header: "&6=== Команди OnArea ==="
   pos0: "&e/onarea pos0 &f- Задати початкову точку"
   pos1: "&e/onarea pos1 &f- Задати кінцеву точку"
@@ -74,3 +75,7 @@ lang:
   current: "&eПоточна мова: &f{locale} &7({source})"
   auto: "автоматично"
   manual: "вручну"
+
+reload:
+  done: "&aПерезавантажено."
+  failed: "&cНе вдалося прочитати {file}. Нічого не змінено."

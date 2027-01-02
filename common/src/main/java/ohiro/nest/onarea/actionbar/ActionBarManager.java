@@ -40,15 +40,15 @@ public final class ActionBarManager {
     private final Scheduler scheduler;
     private final Output output;
 
-    private final boolean enabled;
-    private final boolean keepAlive;
-    private final boolean forceClearOnExit;
+    private volatile boolean enabled;
+    private volatile boolean keepAlive;
+    private volatile boolean forceClearOnExit;
 
     // Folia はイベントが並列処理されるため ConcurrentHashMap を使用
     private final ConcurrentHashMap<UUID, Task> activeTasks = new ConcurrentHashMap<>();
 
     /** merge モードのときだけ非 null */
-    private ActionBarMerger merger;
+    private volatile ActionBarMerger merger;
     private ActionBarInterceptor interceptor;
 
     /** 表示名のプレースホルダーを置き換える処理（PlaceholderAPI がなければそのまま返す） */
@@ -59,6 +59,18 @@ public final class ActionBarManager {
         this.scheduler = scheduler;
         this.output    = output;
 
+        configure(cfg);
+    }
+
+    public void reload(ConfigNode cfg) {
+        activeTasks.values().forEach(Task::cancel);
+        activeTasks.clear();
+        shutdown();
+        merger = null;
+        configure(cfg);
+    }
+
+    private void configure(ConfigNode cfg) {
         this.enabled          = cfg.getBoolean("action-bar.enabled",             true);
         this.keepAlive        = cfg.getBoolean("action-bar.keep-alive",          true);
         this.forceClearOnExit = cfg.getBoolean("action-bar.force-clear-on-exit", false);

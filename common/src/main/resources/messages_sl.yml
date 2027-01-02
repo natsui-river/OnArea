@@ -1,6 +1,6 @@
 # OnArea - Slovenščina
 
-lang-version: 5
+lang-version: 6
 
 plugin:
   enabled: "OnArea je omogočen."
@@ -55,6 +55,7 @@ help:
   point: "&e/onarea point set <ID točke> [prikazno ime] &f- Shrani trenutno lokacijo kot točko"
   link: "&e/onarea link <ID območja> <ID točke> [default] &f- Poveži točko z območjem"
   tp: "&e/onarea tp <ID območja> [igralec] &f- Teleportiraj se na območje"
+  reload: "&e/onarea reload &f- Ponovno naloži nastavitve in datoteke"
   header: "&6=== Ukazi OnArea ==="
   pos0: "&e/onarea pos0 &f- Nastavi začetno točko"
   pos1: "&e/onarea pos1 &f- Nastavi končno točko"
@@ -74,3 +75,7 @@ lang:
   current: "&eTrenutni jezik: &f{locale} &7({source})"
   auto: "samodejno"
   manual: "ročno"
+
+reload:
+  done: "&aPonovno naloženo."
+  failed: "&cDatoteke {file} ni bilo mogoče prebrati. Nič ni bilo spremenjeno."

@@ -90,6 +90,7 @@ PlaceholderAPI is optional. When it is installed, area display names can contain
 * `/onarea lang <code>` – Changes the language (e.g. `ja`, `en`, `zh_tw`; see the list under Multilingual Support, or use a custom one).
 * `/onarea lang reset` – Clears the manual language setting and reverts to automatic detection.
 * `/onarea debug` – Displays registered areas with borders. Running it again will hide them.
+* `/onarea reload` – Reloads `config.yml`, `areas.yml`, `points.yml` and the language files. Nothing changes if one of them cannot be read. Can also be used from the console.
 
 The console and command blocks can use `edit`, `delete`, `actionbar`, `list`, `link`, `unlink`, `tp`, `point list`, `point delete`, and `point tp`. A player must be specified when teleporting.
 

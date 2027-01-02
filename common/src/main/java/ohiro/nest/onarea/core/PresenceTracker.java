@@ -42,6 +42,10 @@ public class PresenceTracker<A extends AreaData> {
         return key.equals(shown.put(uuid, key)) ? Display.UNCHANGED : Display.SHOW;
     }
 
+    public void invalidateDisplay(UUID uuid) {
+        shown.computeIfPresent(uuid, (id, key) -> "");
+    }
+
     /** @return エリアが変わらなければ null */
     public Move<A> updateCurrent(UUID uuid, A next) {
         A previous = next == null ? current.remove(uuid) : current.put(uuid, next);

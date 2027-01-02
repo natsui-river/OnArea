@@ -40,6 +40,14 @@ public class PointRepository<P extends PointData> {
         }
     }
 
+    public synchronized void reload() {
+        ConfigFile latest = platform.loadYaml(file);
+        Map<String, P> next = new java.util.HashMap<>();
+        for (P value : PointStore.read(latest, factory)) next.put(value.getId().toLowerCase(), value);
+        points.keySet().retainAll(next.keySet());
+        points.putAll(next);
+    }
+
     public void put(P point) {
         points.put(point.getId().toLowerCase(), point);
         save();

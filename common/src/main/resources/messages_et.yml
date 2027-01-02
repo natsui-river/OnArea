@@ -1,6 +1,6 @@
 # OnArea - Eesti
 
-lang-version: 5
+lang-version: 6
 
 plugin:
   enabled: "OnArea on sisse lülitatud."
@@ -55,6 +55,7 @@ help:
   point: "&e/onarea point set <punkti ID> [kuvanimi] &f- Salvesta praegune asukoht punktina"
   link: "&e/onarea link <ala ID> <punkti ID> [default] &f- Seo punkt alaga"
   tp: "&e/onarea tp <ala ID> [mängija] &f- Teleporteeru alale"
+  reload: "&e/onarea reload &f- Laadi seaded ja failid uuesti"
   header: "&6=== OnArea käsud ==="
   pos0: "&e/onarea pos0 &f- Määra alguspunkt"
   pos1: "&e/onarea pos1 &f- Määra lõpp-punkt"
@@ -74,3 +75,7 @@ lang:
   current: "&ePraegune keel: &f{locale} &7({source})"
   auto: "automaatne"
   manual: "käsitsi"
+
+reload:
+  done: "&aUuesti laaditud."
+  failed: "&cFaili {file} ei saanud lugeda. Midagi ei muudetud."

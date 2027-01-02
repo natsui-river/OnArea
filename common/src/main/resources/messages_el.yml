@@ -1,6 +1,6 @@
 # OnArea - Ελληνικά
 
-lang-version: 5
+lang-version: 6
 
 plugin:
   enabled: "Το OnArea ενεργοποιήθηκε."
@@ -55,6 +55,7 @@ help:
   point: "&e/onarea point set <ID σημείου> [εμφανιζόμενο όνομα] &f- Αποθήκευση της τρέχουσας θέσης ως σημείο"
   link: "&e/onarea link <ID περιοχής> <ID σημείου> [default] &f- Σύνδεση σημείου με περιοχή"
   tp: "&e/onarea tp <ID περιοχής> [παίκτης] &f- Τηλεμεταφορά σε περιοχή"
+  reload: "&e/onarea reload &f- Επαναφόρτωση ρυθμίσεων και αρχείων"
   header: "&6=== Εντολές OnArea ==="
   pos0: "&e/onarea pos0 &f- Ορισμός αρχικού σημείου"
   pos1: "&e/onarea pos1 &f- Ορισμός τελικού σημείου"
@@ -74,3 +75,7 @@ lang:
   current: "&eΤρέχουσα γλώσσα: &f{locale} &7({source})"
   auto: "αυτόματα"
   manual: "χειροκίνητα"
+
+reload:
+  done: "&aΗ επαναφόρτωση ολοκληρώθηκε."
+  failed: "&cΔεν ήταν δυνατή η ανάγνωση του {file}. Δεν άλλαξε τίποτα."

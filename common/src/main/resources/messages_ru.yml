@@ -1,6 +1,6 @@
 # OnArea - Определение сообщений на русском языке
 
-lang-version: 5
+lang-version: 6
 
 plugin:
   enabled: "OnArea включён."
@@ -55,6 +55,7 @@ help:
   point: "&e/onarea point set <ID точки> [название] &f- Сохранить текущую позицию как точку"
   link: "&e/onarea link <ID области> <ID точки> [default] &f- Привязать точку к области"
   tp: "&e/onarea tp <ID области> [игрок] &f- Телепорт в область"
+  reload: "&e/onarea reload &f- Перезагрузить настройки и файлы"
   header: "&6=== Команды OnArea ==="
   pos0: "&e/onarea pos0 &f- Установить начальную точку"
   pos1: "&e/onarea pos1 &f- Установить конечную точку"
@@ -74,3 +75,7 @@ lang:
   current: "&eТекущий язык: &f{locale} &7({source})"
   auto: "авто"
   manual: "вручную"
+
+reload:
+  done: "&aПерезагрузка выполнена."
+  failed: "&cНе удалось прочитать {file}. Ничего не изменено."

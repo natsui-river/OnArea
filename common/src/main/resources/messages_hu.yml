@@ -1,6 +1,6 @@
 # OnArea - Magyar
 
-lang-version: 5
+lang-version: 6
 
 plugin:
   enabled: "A(z) OnArea bekapcsolva."
@@ -55,6 +55,7 @@ help:
   point: "&e/onarea point set <pont ID> [megjelenített név] &f- Jelenlegi hely mentése pontként"
   link: "&e/onarea link <terület ID> <pont ID> [default] &f- Pont kapcsolása területhez"
   tp: "&e/onarea tp <terület ID> [játékos] &f- Teleportálás egy területre"
+  reload: "&e/onarea reload &f- Beállítások és fájlok újratöltése"
   header: "&6=== OnArea parancsok ==="
   pos0: "&e/onarea pos0 &f- Kezdőpont beállítása"
   pos1: "&e/onarea pos1 &f- Végpont beállítása"
@@ -74,3 +75,7 @@ lang:
   current: "&eJelenlegi nyelv: &f{locale} &7({source})"
   auto: "automatikus"
   manual: "kézi"
+
+reload:
+  done: "&aÚjratöltve."
+  failed: "&cA(z) {file} nem olvasható. Semmi sem változott."

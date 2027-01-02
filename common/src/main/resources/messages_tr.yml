@@ -1,6 +1,6 @@
 # OnArea - Türkçe
 
-lang-version: 5
+lang-version: 6
 
 plugin:
   enabled: "OnArea etkinleştirildi."
@@ -55,6 +55,7 @@ help:
   point: "&e/onarea point set <nokta ID> [görünen ad] &f- Mevcut konumu nokta olarak kaydet"
   link: "&e/onarea link <bölge ID> <nokta ID> [default] &f- Bir noktayı bölgeye bağla"
   tp: "&e/onarea tp <bölge ID> [oyuncu] &f- Bir bölgeye ışınlan"
+  reload: "&e/onarea reload &f- Ayarları ve dosyaları yeniden yükle"
   header: "&6=== OnArea komutları ==="
   pos0: "&e/onarea pos0 &f- Başlangıç noktasını ayarla"
   pos1: "&e/onarea pos1 &f- Bitiş noktasını ayarla"
@@ -74,3 +75,7 @@ lang:
   current: "&eGeçerli dil: &f{locale} &7({source})"
   auto: "otomatik"
   manual: "elle"
+
+reload:
+  done: "&aYeniden yüklendi."
+  failed: "&c{file} okunamadı. Hiçbir şey değiştirilmedi."

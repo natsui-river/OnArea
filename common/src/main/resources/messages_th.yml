@@ -1,6 +1,6 @@
 # OnArea - ไทย
 
-lang-version: 5
+lang-version: 6
 
 plugin:
   enabled: "เปิดใช้งาน OnArea แล้ว"
@@ -55,6 +55,7 @@ help:
   point: "&e/onarea point set <ID จุด> [ชื่อที่แสดง] &f- บันทึกตำแหน่งปัจจุบันเป็นจุด"
   link: "&e/onarea link <ID พื้นที่> <ID จุด> [default] &f- เชื่อมจุดกับพื้นที่"
   tp: "&e/onarea tp <ID พื้นที่> [ผู้เล่น] &f- เทเลพอร์ตไปยังพื้นที่"
+  reload: "&e/onarea reload &f- โหลดการตั้งค่าและไฟล์ใหม่"
   header: "&6=== คำสั่ง OnArea ==="
   pos0: "&e/onarea pos0 &f- กำหนดจุดเริ่มต้น"
   pos1: "&e/onarea pos1 &f- กำหนดจุดสิ้นสุด"
@@ -74,3 +75,7 @@ lang:
   current: "&eภาษาปัจจุบัน: &f{locale} &7({source})"
   auto: "อัตโนมัติ"
   manual: "กำหนดเอง"
+
+reload:
+  done: "&aโหลดใหม่แล้ว"
+  failed: "&cไม่สามารถอ่าน {file} ได้ ไม่มีการเปลี่ยนแปลงใดๆ"

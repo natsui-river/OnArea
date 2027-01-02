@@ -1,6 +1,6 @@
 # OnArea - Svenska
 
-lang-version: 5
+lang-version: 6
 
 plugin:
   enabled: "OnArea har aktiverats."
@@ -55,6 +55,7 @@ help:
   point: "&e/onarea point set <punkt-ID> [visningsnamn] &f- Spara nuvarande plats som punkt"
   link: "&e/onarea link <område-ID> <punkt-ID> [default] &f- Länka en punkt till ett område"
   tp: "&e/onarea tp <område-ID> [spelare] &f- Teleportera till ett område"
+  reload: "&e/onarea reload &f- Ladda om inställningar och filer"
   header: "&6=== OnArea-kommandon ==="
   pos0: "&e/onarea pos0 &f- Ange startpunkt"
   pos1: "&e/onarea pos1 &f- Ange slutpunkt"
@@ -74,3 +75,7 @@ lang:
   current: "&eNuvarande språk: &f{locale} &7({source})"
   auto: "automatiskt"
   manual: "manuellt"
+
+reload:
+  done: "&aOmladdad."
+  failed: "&cKunde inte läsa {file}. Inget ändrades."
